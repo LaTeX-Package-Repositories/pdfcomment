@@ -60,7 +60,7 @@
 2012/09/28  Bugfix: problem with boxes around tooltips [jk]
             spurious backslash in "/Ff/65536\space%" in line 2967, see:
             https://bitbucket.org/kleberj/pdfcomment/issue/8/pdftooltip-tooltip-area-is-displayed-like
-            http://tex.stackexchange.com/questions/34698/strange-appearance-of-tooltips-produced-by-pdfcomment
+            https://tex.stackexchange.com/questions/34698/strange-appearance-of-tooltips-produced-by-pdfcomment
 
             reported by: diabonas
 
